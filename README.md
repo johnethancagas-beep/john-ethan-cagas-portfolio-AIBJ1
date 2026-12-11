@@ -49,10 +49,9 @@ Cagas_John_Ethan_AIBJ1/
 
 ## Repository and Live Website
 
-**GitHub Repository:** To be added after publishing.
+**GitHub Repository:** https://github.com/johnethancagas-beep/john-ethan-cagas-portfolio-AIBJ1
 
-**Live Website:** To be added after deployment.
-
+**Live Website:** https://johnethancagas-beep.github.io/john-ethan-cagas-portfolio-AIBJ1/
 ## Author
 
 John Ethan Cagas  
