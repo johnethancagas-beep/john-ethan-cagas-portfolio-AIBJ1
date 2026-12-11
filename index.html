@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="John Ethan Cagas - Personal IT Portfolio">
+    <title>John Ethan Cagas | Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="#home" class="logo">JE<span>.</span></a>
+
+            <div class="nav-actions">
+                <button id="themeToggle" type="button" aria-label="Toggle color theme">☀</button>
+                <button id="menuToggle" type="button"
+                    aria-label="Open navigation menu" aria-expanded="false">☰</button>
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div id="loading" class="status-message" role="status">
+            Loading portfolio...
+        </div>
+
+        <div id="error" class="status-message error-message" role="alert" hidden>
+        </div>
+
+        <div id="portfolioContent" hidden>
+
+            <section id="home" class="hero section">
+                <div id="heroContent"></div>
+                <div id="heroImage"></div>
+            </section>
+
+            <section id="about" class="section">
+                <div class="section-heading">
+                    <p class="eyebrow">GET TO KNOW ME</p>
+                    <h2>About <span>Me</span></h2>
+                </div>
+                <div id="aboutContent"></div>
+            </section>
+
+            <section id="skills" class="section alternate">
+                <div class="section-heading">
+                    <p class="eyebrow">WHAT I CAN DO</p>
+                    <h2>My <span>Skills</span></h2>
+                </div>
+                <div id="skillsContainer" class="skills-grid"></div>
+            </section>
+
+            <section id="projects" class="section">
+                <div class="section-heading">
+                    <p class="eyebrow">MY RECENT WORK</p>
+                    <h2>My <span>Projects</span></h2>
+                </div>
+
+                <div class="project-controls">
+                    <input type="search" id="projectSearch"
+                        placeholder="Search projects..." aria-label="Search projects">
+                    <select id="projectFilter" aria-label="Filter projects">
+                        <option value="all">All Projects</option>
+                    </select>
+                </div>
+
+                <div id="projectsContainer" class="projects-grid"></div>
+            </section>
+
+            <section id="education" class="section alternate">
+                <div class="section-heading">
+                    <p class="eyebrow">MY ACADEMIC BACKGROUND</p>
+                    <h2>My <span>Education</span></h2>
+                </div>
+                <div id="educationContainer" class="education-grid"></div>
+            </section>
+
+            <section id="contact" class="section">
+                <div class="section-heading">
+                    <p class="eyebrow">LET'S CONNECT</p>
+                    <h2>Contact <span>Me</span></h2>
+                </div>
+                <div id="contactContent"></div>
+                <div id="socialLinks" class="social-links"></div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p id="footerText"></p>
+    </footer>
+
+    <button id="backToTop" type="button" aria-label="Back to top">↑</button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

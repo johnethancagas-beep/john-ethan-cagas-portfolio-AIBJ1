@@ -1,0 +1,121 @@
+
+{
+  "personalInfo": {
+    "name": "John Ethan Cagas",
+    "initials": "JE.",
+    "title": "Information Technology Graduate",
+    "location": "Butuan City, Philippines",
+    "email": "zenkaein428@gmail.com",
+    "phone": "09506996194",
+    "profileImage": "images/profile.jpg",
+    "introduction": "A motivated and detail-oriented Information Technology graduate seeking an entry-level position where I can apply my knowledge in programming, web development, computer systems, and networking.",
+    "about": "I am John Ethan Cagas, an Information Technology graduate from Caraga State University – Main Campus. I have an interest in programming, web development, computer systems, and networking. I value continuous learning, teamwork, and personal development. I aim to apply my technical knowledge and problem-solving abilities while gaining professional experience."
+  },
+
+  "skills": [
+    {
+      "category": "Office and Productivity",
+      "items": [
+        "Word Processing",
+        "Presentation Creation",
+        "Spreadsheet Management",
+        "Email Communication",
+        "Data Entry",
+        "Basic Graphic Design"
+      ]
+    },
+    {
+      "category": "Web Development and Programming",
+      "items": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "category": "Soft Skills",
+      "items": [
+        "Communication",
+        "Customer Service",
+        "Teamwork",
+        "Time Management",
+        "Problem Solving",
+        "Adaptability"
+      ]
+    }
+  ],
+
+  "projects": [
+    {
+      "title": "KBO NI LUZ – Official Clan Website",
+      "category": "Web Development",
+      "description": "Designed and developed an official website for a Clash of Clans gaming clan. It features a custom gaming-inspired interface, clan identity, leadership information, and interactive navigation.",
+      "image": "images/kbo-website.png",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "link": ""
+    },
+    {
+      "title": "Personal Monthsary Website",
+      "category": "Web Development",
+      "description": "Developed a personalized website featuring a photo gallery, relationship timeline, countdown, and interactive elements. This project demonstrates creative web design and responsive layouts.",
+      "image": "images/monthsary-website.png",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+     "link": ""
+    },
+    {
+      "title": "Student Records Management System",
+      "category": "Programming and Data Management",
+      "description": "Developed a student records application that retrieves information from a JSON dataset using the JavaScript Fetch API. It includes search, sorting, and filtering functionalities.",
+      "image": "images/student-records.png",
+      "technologies": [
+        "JavaScript",
+        "Fetch API",
+        "JSON",
+        "HTML",
+        "CSS"
+      ],
+      "link": ""
+    }
+  ],
+
+  "education": [
+    {
+      "degree": "Bachelor of Science in Information Technology",
+      "school": "Caraga State University – Main Campus",
+      "location": "Butuan City, Agusan del Norte, Philippines",
+      "period": "2021 – 2026"
+    },
+    {
+      "degree": "Humanities and Social Sciences (HUMSS)",
+      "school": "Saint John's School of Bacuag Inc.",
+      "location": "Bacuag, Surigao del Norte, Philippines",
+      "period": "2015 – 2021",
+      "achievement": "With Honors"
+    }
+  ],
+
+  "contact": {
+    "email": "zenkaein428@gmail.com",
+    "phone": "09506996194",
+    "message": "Feel free to reach out for professional opportunities and inquiries."
+  },
+
+  "socialLinks": [
+    {
+      "name": "Facebook",
+      "url": ""
+    },
+    {
+      "name": "GitHub",
+      "url": ""
+    }
+  ]
+}
