@@ -108,14 +108,14 @@
     "message": "Feel free to reach out for professional opportunities and inquiries."
   },
 
-  "socialLinks": [
+"socialLinks": [
     {
-      "name": "Facebook",
-      "url": ""
+        "name": "Facebook",
+        "url": "https://www.facebook.com/johann.cagas/"
     },
     {
-      "name": "GitHub",
-      "url": ""
+        "name": "GitHub",
+        "url": "https://github.com/johnethancagas-beep"
     }
-  ]
+]
 }
