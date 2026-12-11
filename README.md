@@ -44,7 +44,7 @@ Cagas_John_Ethan_AIBJ1/
 ## Projects Included
 
 1. KBO NI LUZ – Official Clan Website
-2. Personal Monthsary Website
+2. Calculator Web Application
 3. Student Records Management System
 
 ## Repository and Live Website
