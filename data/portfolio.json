@@ -45,46 +45,33 @@
     }
   ],
 
-  "projects": [
-    {
-      "title": "KBO NI LUZ – Official Clan Website",
-      "category": "Web Development",
-      "description": "Designed and developed an official website for a Clash of Clans gaming clan. It features a custom gaming-inspired interface, clan identity, leadership information, and interactive navigation.",
-      "image": "images/kbo-website.png",
-      "technologies": [
-        "HTML",
-        "CSS",
-        "JavaScript"
-      ],
-      "link": ""
-    },
-    {
-      "title": "Personal Monthsary Website",
-      "category": "Web Development",
-      "description": "Developed a personalized website featuring a photo gallery, relationship timeline, countdown, and interactive elements. This project demonstrates creative web design and responsive layouts.",
-      "image": "images/monthsary-website.png",
-      "technologies": [
-        "HTML",
-        "CSS",
-        "JavaScript"
-      ],
-     "link": ""
-    },
-    {
-      "title": "Student Records Management System",
-      "category": "Programming and Data Management",
-      "description": "Developed a student records application that retrieves information from a JSON dataset using the JavaScript Fetch API. It includes search, sorting, and filtering functionalities.",
-      "image": "images/student-records.png",
-      "technologies": [
-        "JavaScript",
-        "Fetch API",
-        "JSON",
-        "HTML",
-        "CSS"
-      ],
-      "link": ""
-    }
-  ],
+  
+"projects": [
+  {
+    "title": "KBO NI LUZ – Official Clan Website",
+    "category": "Web Development",
+    "description": "Designed and developed an official website for a Clash of Clans gaming clan. It features a custom gaming-inspired interface, clan identity, leadership information, and interactive navigation.",
+    "image": "images/kbo-website.png",
+    "technologies": ["HTML", "CSS", "JavaScript"],
+    "link": ""
+  },
+  {
+    "title": "Calculator Web Application",
+    "category": "Web Development",
+    "description": "A responsive calculator website inspired by the iPhone calculator interface. It performs basic arithmetic operations such as addition, subtraction, multiplication, and division, with a clean black and orange design.",
+    "image": "images/calculator-website.png",
+    "technologies": ["HTML", "CSS", "JavaScript"],
+    "link": ""
+  },
+  {
+    "title": "Student Records Management System",
+    "category": "Programming and Data Management",
+    "description": "Developed a student records application that retrieves information from a JSON dataset using the JavaScript Fetch API. It includes search, sorting, and filtering functionalities.",
+    "image": "images/student-records.png",
+    "technologies": ["JavaScript", "Fetch API", "JSON", "HTML", "CSS"],
+    "link": ""
+  }
+],
 
   "education": [
     {
